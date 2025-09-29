@@ -90,10 +90,10 @@ This repository contains a dynamic **Financial Performance Dashboard** built in 
 
 ## **Screenshots**
 ### **Executive Summary**
-![Executive Summary](https://github.com/RishabhInsights/FinancialPerformanceAnalysis-PowerBI-Project/blob/main/FinancialPerformanceAnalysis/BI%20Report/ExecutiveSummary.png)
+![Executive Summary](https://github.com/mahlakechris93/Financial-Performance-Analysis-PowerBI/blob/main/FinancialPerformanceAnalysis/BI%20Report/ExecutiveSummary.png)
 
 ### **Cumulative Performance**
-![Cumulative Performance](https://github.com/RishabhInsights/FinancialPerformanceAnalysis-PowerBI-Project/blob/main/FinancialPerformanceAnalysis/BI%20Report/CumulativePerformance.png)
+![Cumulative Performance](https://github.com/mahlakechris93/Financial-Performance-Analysis-PowerBI/blob/main/FinancialPerformanceAnalysis/BI%20Report/CumulativePerformance.png)
 
 ---
 
