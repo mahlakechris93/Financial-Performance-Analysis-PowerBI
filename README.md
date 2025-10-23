@@ -106,4 +106,4 @@ This repository contains a dynamic **Financial Performance Dashboard** built in 
 For any queries or suggestions, feel free to contact me:
 - **Name**: Chris Mahlake
 - **Email**: mahlakechris93@gmail.com
-- **LinkedIn**: [My LinkedIn Profile](https://www.linkedin.com/in/chris-mahlake-623428213/)
+- **LinkedIn**: [My LinkedIn Profile](https://www.linkedin.com/in/mahlakechris93/)
